@@ -1,0 +1,324 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>狂扁小模型 · 硅谷乐园</title><style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#101526;overflow:hidden}body{display:grid;place-items:center}#movie{width:min(100vw,177.777778vh);position:relative}svg{display:block;width:100%;user-select:none;touch-action:none}#desk{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:#fff9e5;padding:12px 16px;font:15px Microsoft YaHei,sans-serif;background:#122032ef;transition:opacity .16s}#desk.hide{opacity:0;pointer-events:none}button,select{padding:6px 11px;font:inherit;background:#254658;color:#fff6d2;border:1px solid #788e89;border-radius:4px;cursor:pointer}input{flex:1;min-width:60px;accent-color:#ffb855}button:hover{background:#9a4739}#time{font-variant-numeric:tabular-nums}
+</style><style id="scene-art01">
+ #movie[data-scene-view="court"] :is(#courtScore01,#dunk16,#inHoop24,#flag164,#flag163){visibility:hidden}
+ #movie[data-scene-receipt="waiting"] #pass16, #movie[data-scene-view="garage"] #pass16{visibility:hidden}
+ #movie[data-scene-view="garage"] #garageCargo01{filter:brightness(.58)}
+ #movie[data-scene-view="garage"] #garageCar01{opacity:.8}
+ #metal06,#enamel06,#driver06{filter:url(#carPaint06)}
+ #movie[data-scene-view="court"] #crowdWave01 > g{transform:none}
+ </style><meta name="scene-base01" content="55456662d656496a50563e8a219e34f23596cc66f4b414c66c8b107d680e15aa"><meta name="scene-base02" content="86943d677540d2ae66a84e3149f1918b872f9afc9c6de1efd35c20180ae351ee"><meta name="scene-base03" content="8e744b0a834a7a89ad57715a4ab79d1d89c9b0dc5840bbd4e9507d98baaec5fe"><meta name="scene23" content="play">
+<style>
+#boot23{z-index:2100;position:fixed;inset:0;display:grid;place-items:center;background:#0d1424;color:#cfe8f6;pointer-events:none;font:600 clamp(13px,1.38vw,24px)/1.5 Consolas,'Microsoft YaHei',monospace}
+#boot23 section{min-width:min(28em,80vw)}
+#boot23 header{display:flex;align-items:baseline;justify-content:space-between;gap:2em;color:#90aec4}
+#boot23 b{color:#7af4c3}
+#boot23 i{position:relative;display:block;overflow:hidden;margin-top:.84em;height:.43em;background:#22374e}
+
+
+
+#movie{isolation:isolate}#movie #start:focus-visible{outline:2px solid #ffe4a9}
+</style></head><body><div id="boot23" role="status"><section><header><span><b>jj@local</b> ~ $ ./park</span><span id="loading23">正在载入</span></header><i></i><noscript>请在支持 JavaScript 的浏览器中打开。</noscript></section></div><style>
+#boot23{pointer-events:auto;font-variant-numeric:tabular-nums;--fill:0%}
+#boot23[hidden],#netWait[hidden],#boot23 i:after{display:none!important}
+#boot23 i,#netWait .track{position:relative;display:block;overflow:hidden;height:.43em;background:#22374e}
+#boot23 i:before,#netWait .track:before{content:"";display:block;position:absolute;inset:0;background:#ffd474;transform:scaleX(var(--fill,0));transform-origin:0% 50%}
+#boot23 section{max-width:94vw}
+#boot23 header{line-height:1.5;white-space:nowrap}
+#boot23 .retry,#netWait .retry{margin-top:.6em;border:0;background:transparent;padding:.1em 0;color:#ffd474;font:inherit;cursor:pointer}
+#netWait{position:fixed;left:50%;bottom:calc((100vh - min(100vh,56.25vw))/2 + min(4vh,2.25vw));transform:translateX(-50%);background:#081326;color:#d8ecfc;z-index:2050;font:600 clamp(12px,min(1.3vw,2.3vh),20px)/1.25 Consolas,"Microsoft YaHei",monospace;font-variant-numeric:tabular-nums;padding:.55em 1em .65em;min-width:min(15em,93vw);white-space:nowrap;border-left:3px solid #6ef3c3}
+#netWait header{display:flex;align-items:center;justify-content:space-between;gap:1.35em}
+#netWait b{font-weight:700;color:#7af4c3}
+#netWait .track{margin-top:.45em;height:.26em}
+#netWait[data-gate]{bottom:auto;top:calc((100vh - min(100vh,56.25vw))/2 + 1em);left:auto;right:calc((100vw - min(100vw,177.777778vh))/2 + 1em);transform:none}
+body[data-pending] #title08 #start{display:none!important}
+body[data-fence] .go30{visibility:hidden}
+@media(max-width:520px){#boot23 section{min-width:90vw}#boot23 header{gap:.4em}#netWait{font-size:11px}}
+</style>
+<aside id="netWait" role="status" hidden><header><b>❯ 载入</b><span>0%</span></header><div class="track"></div></aside>
+<script>
+;(function bootOnline(manifest){
+'use strict'
+const el=id=>document.getElementById(id)
+const boot=el('boot23'),status=el('loading23'),panel=el('netWait'),body=document.body
+const hint=panel.querySelector('span'),label=panel.querySelector('b')
+const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms))
+const retry=document.createElement('button')
+retry.className='retry';retry.type='button';retry.textContent='↵ 重试'
+const progress=boot.querySelector('i')
+const firstList=[...manifest.intro,...manifest.first],restList=manifest.rest
+const total=list=>list.reduce((s,r)=>s+r.bytes,0)
+const firstSize=total(firstList),secondSize=total(restList)
+const text=new TextDecoder('utf-8',{fatal:true})
+const earlyHash=/^#(?:s0[1-6]|fight5|learn20|tea[01]|drive)$/
+const jump=!!location.hash||/[?&](?:exit|still)(?:=|&|$)/.test(location.search)
+const deep=jump&&!earlyHash.test(location.hash)&&!/[?&]still(?:=|&|$)/.test(location.search)
+const shell=new Map(),pages=new Map(),audio=new Map(),voices=new Map(),missed=new Set()
+let mounted=false,shown=false,firstReady=false,secondReady=false,atTitle=false,edge=false
+// 下载流按首段和后段划分。内存按活动区域管理，重来时直接复用已下载的压缩文件。
+const RIVER=1,ALLEY=2
+let demand=0,warm=0,downloaded=false,primed=false,preparing=false,failed=null,busy=false,repaint=null,milestone=false
+let firstBytes=0,secondBytes=0,lastUI='',booting=true,initError=false
+const url=new URL('.',location.href)
+for(const x of [...firstList,...restList]){x.got=0;x.ok=false}
+for(const line of [progress,panel.querySelector('.track')]){
+ line.setAttribute('role','progressbar')
+ line.setAttribute('aria-label','载入进度')
+ line.setAttribute('aria-valuemin','0');line.setAttribute('aria-valuemax','100')
+}
+function draw(){
+ const bootingLate=deep&&firstReady&&!shown
+ const partB=bootingLate||edge
+ const size=partB?secondSize:firstSize,got=partB?secondBytes:firstBytes
+ const ready=partB?secondReady:firstReady
+ const pct=ready?100:Math.min(99,Math.floor(100*got/size))
+ const problem=failed&&failed.late===partB
+ const pop=shown&&!ready&&(atTitle||edge)
+ const key=[shown,pop,pct,partB,!!problem,ready,milestone,got===size,initError].join('/')
+ if(lastUI===key)return
+ lastUI=key
+ body.toggleAttribute('data-pending',!firstReady)
+ body.toggleAttribute('data-fence',!!(edge&&!secondReady))
+ panel.toggleAttribute('data-gate',edge)
+ panel.hidden=!pop
+ const message=problem?'连接中断':(got===size&&!ready||milestone&&!shown&&ready)?'准备中':partB?'载入下一幕':'正在载入'
+ label.textContent='❯ '+message
+ hint.textContent=pct+'%'
+ if(!initError)status.textContent=message+'  '+pct+'%'
+ for(const wrapper of [boot,panel]){
+  wrapper.style.setProperty('--fill',String(pct/100))
+  wrapper.querySelector('[role=progressbar]').setAttribute('aria-valuenow',String(pct))
+ }
+ if(problem&&(!shown||pop)&&!initError){
+   const parent=shown?panel:boot.querySelector('section')
+   if(retry.parentNode!==parent)parent.append(retry)
+ }else retry.remove()
+}
+function note(row,amount,late){
+ const diff=amount-row.got
+ row.got=amount
+ if(late)secondBytes+=diff
+ else firstBytes+=diff
+ if(!late||edge||booting)draw()
+}
+function panic(detail,error){
+ if(initError)return
+ initError=true
+ console.error('加载异常',error)
+ retry.remove();panel.hidden=true;boot.hidden=false
+ status.textContent=detail
+}
+async function transfer(row,late,attempt){
+ const ctrl=new AbortController()
+ let timer
+ function watch(){clearTimeout(timer);timer=setTimeout(()=>ctrl.abort(),18000)}
+ watch()
+ try{
+  const res=await fetch(new URL(row.path,url),{signal:ctrl.signal,cache:attempt?'reload':'default'})
+  if(!res.ok||!res.body)throw Error('HTTP '+res.status)
+  const reader=res.body.getReader(),arr=new Uint8Array(row.bytes)
+  let offset=0
+  for(;;){
+    const {done,value}=await reader.read()
+    if(done)break
+    watch()
+    if(offset+value.byteLength>arr.length){await reader.cancel();throw Error('资源长度不符')}
+    arr.set(value,offset);offset+=value.byteLength
+    note(row,offset,late)
+  }
+  if(offset!==arr.length)throw Error('传输未完成')
+  if(globalThis.crypto?.subtle){
+    const b=await crypto.subtle.digest('SHA-256',arr)
+    if(Array.from(new Uint8Array(b),v=>v.toString(16).padStart(2,'0')).join('')!==row.hash)throw Error('文件校验失败')
+  }
+  return new Blob([arr])
+ }finally{clearTimeout(timer)}
+}
+async function unpack(row,blob){
+ const data=row.zip?new Response(blob.stream().pipeThrough(new DecompressionStream('gzip'))):blob
+ if(row.kind==='audio'){
+  audio.set(row.key,blob)
+  window.dispatchEvent(new Event('park-tracks'))
+  return
+ }
+ const bytes=new Uint8Array(await data.arrayBuffer())
+ if(bytes.length!==row.plain)throw Error('展开长度不符')
+ if(row.kind==='frames'){
+  let i=0
+  for(const [id,n] of row.parts){
+    pages.set(id,bytes.subarray(i,i+n))
+    i+=n
+  }
+  if(i!==bytes.length)throw Error('画格包不完整')
+ }else if(row.kind==='voice'){
+  voices.set(row.key,bytes)
+ }else shell.set(row.key,text.decode(bytes))
+}
+async function receive(row,late){
+ for(let i=0;i<3;i++){
+   try{
+    const body=await transfer(row,late,i||row.retry)
+    if(late&&row.kind!=='audio')row.packed=body
+    else await unpack(row,body)
+    row.ok=true;row.retry=false
+    return
+   }catch(err){
+    note(row,0,late);row.retry=true
+    if(i===2)throw err
+    await pause(i===0?350:1100)
+   }
+ }
+}
+// 两条下载通道共享同一份清单。重试只请求没有通过校验的部分。
+async function group(list,late){
+ let next=0,issue=null
+ async function pull(){
+   while(!issue&&next<list.length){
+    const r=list[next++]
+    if(r.ok)continue
+    try{await receive(r,late)}catch(error){issue={late,error}}
+   }
+ }
+ await Promise.all([pull(),pull()])
+ if(issue)throw issue
+}
+function refresh(){
+ if(missed.size&&repaint){missed.clear();repaint()}
+}
+function retire(row){
+ if(row.kind==='frames')for(const [id] of row.parts)pages.delete(id)
+ if(row.kind==='voice')voices.delete(row.key)
+ row.open=false
+}
+function syncWarm(){
+ warm=0
+ if(downloaded){
+  for(const zone of [RIVER,ALLEY]){
+   if((zone&demand)&&restList.every(r=>r.zone!==zone||r.open))warm|=zone
+  }
+ }
+ secondReady=downloaded&&(warm&demand)===demand
+}
+async function prepareSecond(){
+ if(preparing||!downloaded||failed)return
+ preparing=true
+ let active=null
+ try{
+  for(;;){
+   // 先归还不在本段活动范围内的画格源数据。保留下载文件以便重开和回退。
+   for(const r of restList)if(r.open&&!(r.zone&demand))retire(r)
+   active=restList.find(r=>(r.zone&demand)&&!r.open)
+   if(!active)break
+   await unpack(active,active.packed)
+   active.open=true
+   await pause(8)
+  }
+  syncWarm()
+  refresh();draw()
+  if(deep&&!mounted&&secondReady)mount()
+ }catch(error){
+  if(active){
+   retire(active);active.ok=false;active.retry=true;delete active.packed
+   downloaded=false;syncWarm();note(active,0,true)
+   failed={error,late:true};draw()
+  }else panic('初始化失败，请刷新',error)
+ }finally{preparing=false}
+}
+function prime(zones=RIVER|ALLEY){
+ if(zones===demand)return
+ demand=zones;primed=!!zones
+ syncWarm()
+ if(downloaded)void prepareSecond()
+}
+const net={
+ bindFrames(fn){repaint=fn},
+ page(n,id){
+  const raw=pages.get(n)
+  if(!raw){missed.add(id);return null}
+  return text.decode(raw)
+ },
+ voice(id){
+  const a=voices.get(id)
+  if(!a)throw Error('声音尚未就绪')
+  return {length:a.length,charCodeAt:i=>a[i]}
+ },
+ hasTrack:id=>audio.has(id),
+ ogg:async id=>new Uint8Array(await audio.get(id).arrayBuffer()),
+ canStart:()=>firstReady,
+ get restReady(){return secondReady},
+ get riverReady(){return !!(warm&RIVER)},
+ get alleyReady(){return !!(warm&ALLEY)},
+ prepared(){milestone=true;draw()},
+ reveal(){
+  shown=true;booting=false;boot.hidden=true;draw()
+ },
+ title(t){if(t!==atTitle){atTitle=t;draw()}},
+ road(x,boundary){
+  // 过球场预备沿河。到了取餐台才展开最后几场，到后巷后回收沿河。
+  let zones=0
+  if(x>=6500&&x<22800)zones|=RIVER
+  if(x>=14600)zones|=ALLEY
+  prime(zones)
+  const next=!!boundary&&!secondReady
+  if(next!==edge){edge=next;draw()}
+ },
+ read:()=>({firstReady,secondReady,firstBytes,secondBytes,firstSize,secondSize,primed,atTitle,edge,shown,
+    downloading:busy,failed:failed?(failed.late?'later':'first'):null,
+    pages:pages.size,downloaded,warm,sourceBytes:[...pages.values()].reduce((s,b)=>s+b.byteLength,0),
+    missing:Array.from(missed).slice(0,12),tracks:audio.size,
+    waitingCompressed:restList.reduce((s,r)=>s+(r.open?0:r.packed?.size||0),0)})
+}
+Object.defineProperty(window,'ParkStream',{value:net})
+function mount(){
+ if(mounted||initError)return
+ mounted=true
+ try{
+  document.body.insertAdjacentHTML('beforeend',shell.get('layout'))
+  shell.delete('layout')
+  // 这两个源块按原始网页顺序执行，代码和清单来自同一版打包器。
+  for(const which of ['combat','world']){
+   const s=document.createElement('script')
+   s.textContent=shell.get(which)
+   document.body.append(s)
+   s.remove();shell.delete(which)
+  }
+  if(!window.movie16?.ready)throw Error('启动模块缺失')
+  window.dispatchEvent(new Event('park-mounted'))
+  window.movie16.ready.catch(err=>panic('初始化失败，请刷新',err))
+ }catch(error){panic('初始化失败，请刷新',error)}
+}
+async function work(){
+ if(busy||initError||preparing)return
+ busy=true;failed=null;draw()
+ try{
+  if(!firstReady){
+   await group(manifest.intro,false)
+   if(!jump)mount()
+   await group(manifest.first,false)
+   firstReady=true;refresh();draw()
+   if(jump&&!deep)mount()
+   if(deep)prime()
+  }
+  if(!downloaded){
+   await group(restList,true)
+   downloaded=true
+   await prepareSecond()
+  }
+ }catch(issue){
+  if(issue?.error){failed=issue;console.warn('网络暂不可用',issue.error);draw()}
+  else panic('初始化失败，请刷新',issue)
+ }finally{busy=false}
+}
+function again(){if(failed&&!busy&&!initError)void work()}
+retry.addEventListener('click',again)
+window.addEventListener('online',again)
+window.addEventListener('keydown',e=>{
+ if(!e.repeat&&retry.isConnected&&['Enter','NumpadEnter','Space'].includes(e.code)){
+  e.stopImmediatePropagation();e.preventDefault();again()
+ }
+},true)
+if(location.protocol==='file:')panic('请通过网页地址打开',new Error('需要 HTTP 服务'))
+else if(typeof DecompressionStream!=='function')panic('请更新浏览器或使用离线版',new Error('不支持 gzip 解压缩'))
+else void work()
+})({"intro":[{"path":"data/7a5a4a05ea2842dc3badefd9.bin","hash":"7a5a4a05ea2842dc3badefd9e8f954d0c5b1aa9f617346418aa4262ae70c52a0","kind":"audio","key":"foley09","bytes":173190,"plain":173190,"zip":false},{"path":"data/8e51d3b4278a47a5188dbe58.bin","hash":"8e51d3b4278a47a5188dbe58d729510a9e755b461739c777638ea4ca030bb83c","kind":"audio","key":"titleStem08","bytes":765656,"plain":765656,"zip":false},{"path":"data/80602e52cba48ffadc53d54a.bin","hash":"80602e52cba48ffadc53d54af2db14ed90a9eb9d951c6f0fb38f53a634eaa1f9","kind":"audio","key":"start09","bytes":6875,"plain":6875,"zip":false},{"path":"data/a7243f0be1716cacad1052f0.bin","hash":"a7243f0be1716cacad1052f06d67859a874f92d485fe0e953664f9c992161f9c","kind":"shell","key":"layout","bytes":2033062,"plain":7406259,"zip":true},{"path":"data/61abf54672b83eba25247676.bin","hash":"61abf54672b83eba252476760d0ec20a1a3adb5f6032817f991b911b73dcc003","kind":"shell","key":"combat","bytes":1344381,"plain":3713966,"zip":true},{"path":"data/0709045fdaa445bc667a9e5d.bin","hash":"0709045fdaa445bc667a9e5d06296b962ed5c32c1fbb375e6d861eaa1e4ee8c7","kind":"shell","key":"world","bytes":2159453,"plain":7054739,"zip":true}],"first":[{"path":"data/0bd4473096888fb340135928.bin","hash":"0bd4473096888fb340135928362dfc7b70ed063f65f77551a51c9dbcc0c0cd9a","kind":"frames","key":0,"bytes":946164,"plain":2541260,"zip":true,"parts":[[0,509762],[1,503387],[2,505784],[3,510212],[4,512115]]},{"path":"data/76a9a510dc8a02ff366b3f3e.bin","hash":"76a9a510dc8a02ff366b3f3ec94915a207e2b1596519d483e0bcca3ab5ca4e4a","kind":"frames","key":5,"bytes":927773,"plain":2502610,"zip":true,"parts":[[5,495273],[6,512000],[7,491189],[8,509686],[9,494462]]},{"path":"data/cddad5acd324e9e44b859781.bin","hash":"cddad5acd324e9e44b85978139c2041045428fefc801b9d862627e60f6d05b29","kind":"frames","key":10,"bytes":948517,"plain":2560067,"zip":true,"parts":[[10,489567],[11,522190],[12,520078],[13,516263],[14,511969]]},{"path":"data/55766637bc8b7034bb63ad0c.bin","hash":"55766637bc8b7034bb63ad0c075237c6dd7cca9ddc55dc7a585660f4989b7887","kind":"frames","key":15,"bytes":942662,"plain":2558416,"zip":true,"parts":[[15,519048],[16,509759],[17,492624],[18,517505],[19,519480]]},{"path":"data/35e869efd9c07cda21ce1e49.bin","hash":"35e869efd9c07cda21ce1e4992bd95802c5764889f491c82bd1222870de03276","kind":"frames","key":20,"bytes":850319,"plain":2566217,"zip":true,"parts":[[20,506783],[21,523818],[22,523054],[23,500917],[24,511645]]},{"path":"data/c53a7f995b00c0cc7cbce7d6.bin","hash":"c53a7f995b00c0cc7cbce7d672cba9e13349aee8d172ea18a67c57f5e3ac5bba","kind":"frames","key":25,"bytes":723959,"plain":2519780,"zip":true,"parts":[[25,518323],[26,493120],[27,491673],[28,500818],[29,515846]]},{"path":"data/0fc44fa2e2d6d988cc6840e5.bin","hash":"0fc44fa2e2d6d988cc6840e5e0d751045d99dfcabe763569fefaea8faa14641b","kind":"frames","key":30,"bytes":799491,"plain":2514457,"zip":true,"parts":[[30,498716],[31,498195],[32,501514],[33,517900],[34,498132]]},{"path":"data/5cf4fc871050de0bf01f6246.bin","hash":"5cf4fc871050de0bf01f62466406697c6f0f724c7bd0198da478f2e341026a5d","kind":"frames","key":35,"bytes":885682,"plain":2510528,"zip":true,"parts":[[35,521048],[36,490761],[37,512504],[38,520145],[39,466070]]},{"path":"data/3074fd4ab74ec3af6120db25.bin","hash":"3074fd4ab74ec3af6120db25312023c40c2bd70b76f74329ea9a8171301c449b","kind":"frames","key":40,"bytes":920626,"plain":2514628,"zip":true,"parts":[[40,501836],[41,513942],[42,473639],[43,519508],[44,505703]]},{"path":"data/e4b19fd10c0bc7345d1c83a9.bin","hash":"e4b19fd10c0bc7345d1c83a9e13e208189e5425198f0ea660de7def0029979a6","kind":"frames","key":45,"bytes":577522,"plain":1572860,"zip":true,"parts":[[45,481488],[46,473320],[47,510114],[48,107938]]},{"path":"data/488826a82af086b731a8e995.bin","hash":"488826a82af086b731a8e995daed863669ec9b3e6f98ab4a40e27643a10b7454","kind":"audio","key":"motor09","bytes":83471,"plain":83471,"zip":false},{"path":"data/2c88c9f239acd733dba6ad37.bin","hash":"2c88c9f239acd733dba6ad370880b252675c15746d74f6cf617eeecb43932e20","kind":"audio","key":"park13","bytes":1712932,"plain":1712932,"zip":false},{"path":"data/908972b1622341973e846322.bin","hash":"908972b1622341973e846322a282f128c4448ab7d80fa4899c067916edc7530e","kind":"audio","key":"shutter12","bytes":924312,"plain":924312,"zip":false},{"path":"data/acbd3ae84c0208514e26b23e.bin","hash":"acbd3ae84c0208514e26b23e64194175c4d4bdde8d88bedc9331db43ea9039c4","kind":"audio","key":"fastLearn20","bytes":248759,"plain":248759,"zip":false}],"rest":[{"path":"data/d5971620fd34f3cc4741d496.bin","hash":"d5971620fd34f3cc4741d4967f82b86f3ae56be1909ecccf14bdc661a25595db","kind":"frames","key":49,"bytes":939429,"plain":2562452,"zip":true,"parts":[[49,514344],[50,513317],[51,517371],[52,496394],[53,521026]],"zone":1},{"path":"data/ee1f8c54470a992df7200421.bin","hash":"ee1f8c54470a992df720042155f9e39a5ac9a75f29a67ce7180221ac597ea7fe","kind":"frames","key":54,"bytes":936757,"plain":2556118,"zip":true,"parts":[[54,509541],[55,521762],[56,517061],[57,499983],[58,507771]],"zone":1},{"path":"data/4db642077e214610c9d38d31.bin","hash":"4db642077e214610c9d38d31a1a7740a351ff8073720ea0809bd201fd6eae266","kind":"frames","key":59,"bytes":946943,"plain":2561047,"zip":true,"parts":[[59,518974],[60,517817],[61,508784],[62,509802],[63,505670]],"zone":1},{"path":"data/26dfb341fc963b8000b113b6.bin","hash":"26dfb341fc963b8000b113b6cb7e46d05bd6e45f759840a2576b788677d86378","kind":"frames","key":64,"bytes":928538,"plain":2534643,"zip":true,"parts":[[64,499893],[65,500014],[66,511981],[67,511989],[68,510766]],"zone":1},{"path":"data/ef3ab49e68cecbe57d087a38.bin","hash":"ef3ab49e68cecbe57d087a38d94cb022139af02f30544de6cb99b1d9165db568","kind":"frames","key":69,"bytes":939817,"plain":2565323,"zip":true,"parts":[[69,513489],[70,517888],[71,506884],[72,519673],[73,507389]],"zone":1},{"path":"data/1f32ee65693f61fd47504eb2.bin","hash":"1f32ee65693f61fd47504eb2d2f980e380e352a62d4a0cd5c623dedcfa265b7c","kind":"frames","key":74,"bytes":937794,"plain":2544015,"zip":true,"parts":[[74,501936],[75,510631],[76,518803],[77,510381],[78,502264]],"zone":1},{"path":"data/b0e011fe4b5b627cdf0ce3a0.bin","hash":"b0e011fe4b5b627cdf0ce3a01a5f88180c423131516b1db432a1ed525630f8e0","kind":"frames","key":79,"bytes":870762,"plain":2572708,"zip":true,"parts":[[79,514788],[80,523091],[81,506588],[82,524233],[83,504008]],"zone":1},{"path":"data/a003adf2fce2aa060c670b5b.bin","hash":"a003adf2fce2aa060c670b5b365ac2ecc7ba35189debca7a62e64ce86ebbb3f1","kind":"frames","key":84,"bytes":951990,"plain":2577119,"zip":true,"parts":[[84,520037],[85,510112],[86,520295],[87,504667],[88,522008]],"zone":1},{"path":"data/46293c024e39d6acb541bb45.bin","hash":"46293c024e39d6acb541bb4553e165f715ec01e044b183b82d2feaa0cebdede7","kind":"frames","key":89,"bytes":909388,"plain":2547535,"zip":true,"parts":[[89,515871],[90,518069],[91,501805],[92,512580],[93,499210]],"zone":1},{"path":"data/97b5fc953bd69f2a97ee45c0.bin","hash":"97b5fc953bd69f2a97ee45c09bdec580f6cb84efb40813ef77b0dd2c655575bb","kind":"frames","key":94,"bytes":438037,"plain":1236694,"zip":true,"parts":[[94,519738],[95,523907],[96,193049]],"zone":1},{"path":"data/d64feee073da209289f87618.bin","hash":"d64feee073da209289f8761823c6af49d391e471ddc7f96421e9b7611877cecc","kind":"frames","key":97,"bytes":887967,"plain":2508663,"zip":true,"parts":[[97,489418],[98,477917],[99,502521],[100,515402],[101,523405]],"zone":2},{"path":"data/00e8d69d99f0d57106f068f4.bin","hash":"00e8d69d99f0d57106f068f477debd1d662888a9249751bc75f39d7dbb8dcf16","kind":"frames","key":102,"bytes":881032,"plain":2503118,"zip":true,"parts":[[102,482661],[103,494609],[104,520151],[105,519339],[106,486358]],"zone":2},{"path":"data/eb94c8eb59d2a501e03c9456.bin","hash":"eb94c8eb59d2a501e03c94565ac1b89c507f2098522afe1b08a0ced197be65e6","kind":"frames","key":107,"bytes":921271,"plain":2490331,"zip":true,"parts":[[107,505620],[108,489953],[109,482445],[110,509742],[111,502571]],"zone":2},{"path":"data/7bbb974757602d0eb56453de.bin","hash":"7bbb974757602d0eb56453dea82eaf1d0bdf0c5ad059de9a7a01d257450b1d2c","kind":"frames","key":112,"bytes":907490,"plain":2467713,"zip":true,"parts":[[112,515383],[113,452631],[114,495828],[115,494430],[116,509441]],"zone":2},{"path":"data/b45f044553eeacd9ecb1de78.bin","hash":"b45f044553eeacd9ecb1de7850af7cfa9ff82e8da1399c16a1d421a55da23f2c","kind":"frames","key":117,"bytes":1039185,"plain":2842081,"zip":true,"parts":[[117,496176],[118,507469],[119,452575],[120,454947],[121,469597],[122,461317]],"zone":2},{"path":"data/0c85b5224fff07da9fbf14db.bin","hash":"0c85b5224fff07da9fbf14dbac77be5189c86a26b654e203895599b162decae3","kind":"frames","key":123,"bytes":1049386,"plain":2869865,"zip":true,"parts":[[123,472165],[124,440100],[125,524008],[126,459292],[127,517623],[128,456677]],"zone":2},{"path":"data/e8dbdd04c7c501b3043a881c.bin","hash":"e8dbdd04c7c501b3043a881cc18f3c74c3c4ebdb30beba57e66c90d983d72297","kind":"frames","key":129,"bytes":754883,"plain":2515012,"zip":true,"parts":[[129,407942],[130,417193],[131,449787],[132,359069],[133,358551],[134,522470]],"zone":2},{"path":"data/08bd001cac763f06c547ed70.bin","hash":"08bd001cac763f06c547ed70bdae8fae90aec0e4e350ad3c50ebbd5185cbc00d","kind":"frames","key":135,"bytes":927685,"plain":2502059,"zip":true,"parts":[[135,502383],[136,493567],[137,519530],[138,487415],[139,499164]],"zone":2},{"path":"data/bf8fef4dae7cc25077d2e76d.bin","hash":"bf8fef4dae7cc25077d2e76ddc21984703dd265b653eff90113673057da6e272","kind":"frames","key":140,"bytes":916936,"plain":2490461,"zip":true,"parts":[[140,516499],[141,453866],[142,521865],[143,495840],[144,502391]],"zone":2},{"path":"data/cce382e24402a2e4ecfb3698.bin","hash":"cce382e24402a2e4ecfb3698c1e987ef6e9d73c321aad2582204014c0442dafd","kind":"frames","key":145,"bytes":929718,"plain":2514871,"zip":true,"parts":[[145,496047],[146,508655],[147,500026],[148,511948],[149,498195]],"zone":2},{"path":"data/f4343eda1bab2808056e3b34.bin","hash":"f4343eda1bab2808056e3b3415331e706e5c4df0ba43be4f64281b11651434e2","kind":"frames","key":150,"bytes":508473,"plain":1372997,"zip":true,"parts":[[150,510876],[151,505437],[152,356684]],"zone":2},{"path":"data/7ef0e6a94919f1b8e2527ab4.bin","hash":"7ef0e6a94919f1b8e2527ab4ac2a9e0976ee93141f499d848e0d2881b72680cf","kind":"voice","key":"loop","bytes":354855,"plain":480000,"zip":true,"zone":2},{"path":"data/0824501b2370f987a6e40fea.bin","hash":"0824501b2370f987a6e40fea2f53543f9561af702a438284fc02ef699bbd4cc1","kind":"voice","key":"jump","bytes":154437,"plain":201600,"zip":true,"zone":2},{"path":"data/a6384128f10d0a4aba590183.bin","hash":"a6384128f10d0a4aba590183c209c5a84e552122c6028cae8f962cc743efec7d","kind":"voice","key":"stop","bytes":46277,"plain":57600,"zip":true,"zone":2},{"path":"data/2fe4df963b65a3b38d93a40a.bin","hash":"2fe4df963b65a3b38d93a40aa260a6006459bfb27c35bba40dd52ef7a28d2f57","kind":"audio","key":"river13","bytes":2163909,"plain":2163909,"zip":false},{"path":"data/9e07c319434db0a15347939a.bin","hash":"9e07c319434db0a15347939a7b3ff61408ceeef4d7ccfe06343869964f6f954e","kind":"audio","key":"dragon12","bytes":1150289,"plain":1150289,"zip":false},{"path":"data/722482aab3f911d0c8ecd32b.bin","hash":"722482aab3f911d0c8ecd32b611baf131bd5e19818073d536a170eb2a2a8361d","kind":"audio","key":"locked13","bytes":1193903,"plain":1193903,"zip":false},{"path":"data/a275ad68cf4a1a11c29ab864.bin","hash":"a275ad68cf4a1a11c29ab8643a27e73e39bd430b99b4e3297c3444147780ba33","kind":"audio","key":"parkStem06","bytes":1918895,"plain":1918895,"zip":false},{"path":"data/805356d1a92bee4934f26a57.bin","hash":"805356d1a92bee4934f26a578ad3ce796bc54863e8f11dc0011d82dfbbd128ed","kind":"audio","key":"sunStem06","bytes":1330535,"plain":1330535,"zip":false}]})
+</script></body></html>

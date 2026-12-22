@@ -1,0 +1,64 @@
+[
+  {
+    "$svg": "art/hero/kick/part-000.svgpart"
+  },
+  {
+    "$svg": "art/hero/kick/part-001.svgpart"
+  },
+  {
+    "$svg": "art/hero/kick/part-002.svgpart"
+  },
+  {
+    "$svg": "art/hero/kick/part-003.svgpart"
+  },
+  {
+    "front": {
+      "$svg": "art/hero/kick/part-004.svgpart"
+    },
+    "shins": [
+      "<g transform=\"translate(221.773 259.682)\"><path fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"4\" d=\"M-37 -43Q-20 -34 -18 -26L-13 -4L7 -5Q8 -29 -9 -49Z\"/><path fill=\"#0c091e\" d=\"M-27 14Q-29 3 -22 -7L-6 -4Q5 -19 15 -11Q25 -11 27 5Q6 12 -27 14Z\"/><path fill=\"#263584\" d=\"M-24 10L-20 -4L-6 0Q4 -15 14 -8Q23 -8 23 2Q4 8 -24 10Z\"/><path fill=\"#fffdf4\" d=\"M-5 -2Q5 -13 17 -5L2 -1Z\"/><circle cx=\"-5\" cy=\"0\" r=\"3.5\" fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"1.7\"/></g>",
+      "<g transform=\"translate(233.136 259.682)\"><path fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"4\" d=\"M-48 -42Q-30 -28 -19 -25L-11 -4L10 -6Q8 -32 -22 -48Z\"/><path fill=\"#0c091e\" d=\"M-27 14Q-29 3 -22 -7L-6 -4Q5 -19 15 -11Q25 -11 27 5Q6 12 -27 14Z\"/><path fill=\"#263584\" d=\"M-24 10L-20 -4L-6 0Q4 -15 14 -8Q23 -8 23 2Q4 8 -24 10Z\"/><path fill=\"#fffdf4\" d=\"M-5 -2Q5 -13 17 -5L2 -1Z\"/><circle cx=\"-5\" cy=\"0\" r=\"3.5\" fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"1.7\"/></g>",
+      "<g transform=\"translate(244.5 259.682)\"><path fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"4\" d=\"M-57 -43Q-45 -30 -20 -26Q-17 -12 -12 -3L8 -7Q7 -32 -13 -41L-35 -52Z\"/><path fill=\"#0c091e\" d=\"M-27 14Q-29 3 -22 -7L-6 -4Q5 -19 15 -11Q25 -11 27 5Q6 12 -27 14Z\"/><path fill=\"#263584\" d=\"M-24 10L-20 -4L-6 0Q4 -15 14 -8Q23 -8 23 2Q4 8 -24 10Z\"/><path fill=\"#fffdf4\" d=\"M-5 -2Q5 -13 17 -5L2 -1Z\"/><circle cx=\"-5\" cy=\"0\" r=\"3.5\" fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"1.7\"/></g>"
+    ],
+    "offset": 0
+  },
+  {
+    "front": {
+      "$svg": "art/hero/kick/part-005.svgpart"
+    },
+    "shins": [
+      "<g transform=\"translate(230.864 233.545)\"><path fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"4\" d=\"M-47 -18Q-40 -5 -14 1L4 -10Q-7 -26 -25 -36Z\"/><path fill=\"#0c091e\" d=\"M-22 21Q-28 12 -24 -1L-10 -3Q-5 -18 9 -16Q21 -20 28 -5Q12 6 -22 21Z\"/><path fill=\"#263584\" d=\"M-20 16Q-22 11 -21 2L-7 0Q-3 -14 10 -13Q18 -16 23 -6Q9 4 -20 16Z\"/><path fill=\"#fffdf4\" d=\"M-7 -1Q-1 -12 14 -10L3 -5Z\"/><circle cx=\"-5\" cy=\"-1\" r=\"3.5\" fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"1.7\"/></g>",
+      "<g transform=\"translate(242.227 233.545)\"><path fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"4\" d=\"M-58 -18Q-41 1 -13 1L5 -9Q-10 -32 -39 -35Z\"/><path fill=\"#0c091e\" d=\"M-22 21Q-28 12 -24 -1L-10 -3Q-5 -18 9 -16Q21 -20 28 -5Q12 6 -22 21Z\"/><path fill=\"#263584\" d=\"M-20 16Q-22 11 -21 2L-7 0Q-3 -14 10 -13Q18 -16 23 -6Q9 4 -20 16Z\"/><path fill=\"#fffdf4\" d=\"M-7 -1Q-1 -12 14 -10L3 -5Z\"/><circle cx=\"-5\" cy=\"-1\" r=\"3.5\" fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"1.7\"/></g>",
+      "<g transform=\"translate(253.591 233.545)\"><path fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"4\" d=\"M-72 -23Q-50 -5 -15 1L6 -9Q-21 -32 -48 -37Z\"/><path fill=\"#0c091e\" d=\"M-22 21Q-28 12 -24 -1L-10 -3Q-5 -18 9 -16Q21 -20 28 -5Q12 6 -22 21Z\"/><path fill=\"#263584\" d=\"M-20 16Q-22 11 -21 2L-7 0Q-3 -14 10 -13Q18 -16 23 -6Q9 4 -20 16Z\"/><path fill=\"#fffdf4\" d=\"M-7 -1Q-1 -12 14 -10L3 -5Z\"/><circle cx=\"-5\" cy=\"-1\" r=\"3.5\" fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"1.7\"/></g>"
+    ],
+    "offset": 8
+  },
+  {
+    "front": {
+      "$svg": "art/hero/kick/part-006.svgpart"
+    },
+    "shins": [
+      "<g transform=\"translate(233.136 227.864)\"><path fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"4\" d=\"M-53 -12Q-28 3 -15 3L4 -11Q-13 -20 -34 -29Z\"/><path fill=\"#0c091e\" d=\"M-20 22Q-27 11 -24 0L-10 -2Q-7 -16 6 -18Q20 -20 27 -7Q12 6 -20 22Z\"/><path fill=\"#263584\" d=\"M-18 17Q-22 11 -21 3L-7 1Q-5 -13 7 -15Q17 -17 22 -8Q10 3 -18 17Z\"/><path fill=\"#fffdf4\" d=\"M-7 0Q-3 -12 13 -12L2 -5Z\"/><circle cx=\"-6\" cy=\"-1\" r=\"3.5\" fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"1.7\"/></g>",
+      "<g transform=\"translate(244.5 227.864)\"><path fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"4\" d=\"M-65 -16Q-44 4 -12 2L4 -10Q-13 -23 -40 -31Z\"/><path fill=\"#0c091e\" d=\"M-20 22Q-27 11 -24 0L-10 -2Q-7 -16 6 -18Q20 -20 27 -7Q12 6 -20 22Z\"/><path fill=\"#263584\" d=\"M-18 17Q-22 11 -21 3L-7 1Q-5 -13 7 -15Q17 -17 22 -8Q10 3 -18 17Z\"/><path fill=\"#fffdf4\" d=\"M-7 0Q-3 -12 13 -12L2 -5Z\"/><circle cx=\"-6\" cy=\"-1\" r=\"3.5\" fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"1.7\"/></g>",
+      "<g transform=\"translate(255.864 227.864)\"><path fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"4\" d=\"M-74 -19Q-48 -1 -13 3L4 -9Q-22 -24 -50 -33Z\"/><path fill=\"#0c091e\" d=\"M-20 22Q-27 11 -24 0L-10 -2Q-7 -16 6 -18Q20 -20 27 -7Q12 6 -20 22Z\"/><path fill=\"#263584\" d=\"M-18 17Q-22 11 -21 3L-7 1Q-5 -13 7 -15Q17 -17 22 -8Q10 3 -18 17Z\"/><path fill=\"#fffdf4\" d=\"M-7 0Q-3 -12 13 -12L2 -5Z\"/><circle cx=\"-6\" cy=\"-1\" r=\"3.5\" fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"1.7\"/></g>"
+    ],
+    "offset": 10
+  },
+  {
+    "front": {
+      "$svg": "art/hero/kick/part-007.svgpart"
+    },
+    "shins": [
+      "<g transform=\"translate(226.318 240.364)\"><path fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"4\" d=\"M-42 -26Q-32 -10 -15 -8L-12 -1L8 -7Q-3 -32 -23 -37Z\"/><path fill=\"#0c091e\" d=\"M-25 18Q-29 7 -23 -4L-10 -3Q1 -18 12 -13Q24 -16 28 0Q10 10 -25 18Z\"/><path fill=\"#263584\" d=\"M-23 14L-21 -1L-8 1Q2 -15 12 -10Q21 -12 24 -2Q9 6 -23 14Z\"/><path fill=\"#fffdf4\" d=\"M-6 0Q0 -12 15 -8L2 -3Z\"/><circle cx=\"-6\" cy=\"0\" r=\"3.5\" fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"1.7\"/></g>",
+      "<g transform=\"translate(237.682 240.364)\"><path fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"4\" d=\"M-54 -27Q-38 -11 -18 -9L-10 -1L9 -9Q-5 -31 -32 -40Z\"/><path fill=\"#0c091e\" d=\"M-25 18Q-29 7 -23 -4L-10 -3Q1 -18 12 -13Q24 -16 28 0Q10 10 -25 18Z\"/><path fill=\"#263584\" d=\"M-23 14L-21 -1L-8 1Q2 -15 12 -10Q21 -12 24 -2Q9 6 -23 14Z\"/><path fill=\"#fffdf4\" d=\"M-6 0Q0 -12 15 -8L2 -3Z\"/><circle cx=\"-6\" cy=\"0\" r=\"3.5\" fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"1.7\"/></g>",
+      "<g transform=\"translate(249.045 240.364)\"><path fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"4\" d=\"M-66 -30Q-46 -14 -19 -10L-9 -1L8 -10Q-8 -33 -41 -42Z\"/><path fill=\"#0c091e\" d=\"M-25 18Q-29 7 -23 -4L-10 -3Q1 -18 12 -13Q24 -16 28 0Q10 10 -25 18Z\"/><path fill=\"#263584\" d=\"M-23 14L-21 -1L-8 1Q2 -15 12 -10Q21 -12 24 -2Q9 6 -23 14Z\"/><path fill=\"#fffdf4\" d=\"M-6 0Q0 -12 15 -8L2 -3Z\"/><circle cx=\"-6\" cy=\"0\" r=\"3.5\" fill=\"#fffdf4\" stroke=\"#0c091e\" stroke-width=\"1.7\"/></g>"
+    ],
+    "offset": 4
+  },
+  {
+    "$svg": "art/hero/kick/part-008.svgpart"
+  },
+  {
+    "$svg": "art/hero/kick/part-009.svgpart"
+  }
+]

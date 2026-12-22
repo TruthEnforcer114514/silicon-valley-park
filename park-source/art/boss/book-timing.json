@@ -1,0 +1,54 @@
+[
+  {
+    "name": "后巷 · 围读",
+    "ms": [
+      245,
+      126,
+      116,
+      114,
+      100,
+      92,
+      90,
+      88,
+      92,
+      92,
+      133,
+      188
+    ],
+    "frames": [
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"0\" transform=\"translate(0 -54) rotate(0) scale(.469) translate(-239 -357)\"><use href=\"#w6-R0\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"0\" transform=\"translate(-1 -53) rotate(-1) scale(.469) translate(-239 -357)\"><use href=\"#w6-R0\"/><path d=\"M216 255Q186 214 136 215Q158 222 153 235L216 260Z\" fill=\"#fffcf7\" stroke=\"#0e0b24\" stroke-width=\"5\"/><path fill=\"#d4cdf7\" d=\"M151 221Q193 235 208 252L165 234Z\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"1\" transform=\"translate(-2 -54) rotate(-2) scale(.469) translate(-230 -357)\"><use href=\"#w6-R1\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"2\" transform=\"translate(0 -57) rotate(1) scale(.469) translate(-228 -351)\"><use href=\"#w6-R2\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"2\" transform=\"translate(0 -54) rotate(3) scale(.469) translate(-228 -351)\"><use href=\"#w6-R2\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"3\" transform=\"translate(4 -55) rotate(7) scale(.469) translate(-235 -348)\"><use href=\"#w6-R3\"/><path d=\"M83 293L51 286L53 281L85 288ZM92 279L69 259L75 254L97 276ZM104 270L97 241L103 239L109 269Z\" fill=\"#0e0b24\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"3\" transform=\"translate(3 -53) rotate(3) scale(.469) translate(-235 -348)\"><use href=\"#w6-R3\"/><path d=\"M83 293L51 286L53 281L85 288ZM92 279L69 259L75 254L97 276ZM104 270L97 241L103 239L109 269Z\" fill=\"#0e0b24\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"2\" transform=\"translate(0 -52) rotate(-3) scale(.469) translate(-228 -351)\"><use href=\"#w6-R2\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"3\" transform=\"translate(3 -55) rotate(4) scale(.469) translate(-235 -348)\"><use href=\"#w6-R3\"/><path d=\"M83 293L51 286L53 281L85 288ZM92 279L69 259L75 254L97 276ZM104 270L97 241L103 239L109 269Z\" fill=\"#0e0b24\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"3\" transform=\"translate(3 -56) rotate(8) scale(.469) translate(-235 -348)\"><use href=\"#w6-R3\"/><path d=\"M83 293L51 286L53 281L85 288ZM92 279L69 259L75 254L97 276ZM104 270L97 241L103 239L109 269Z\" fill=\"#0e0b24\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"2\" transform=\"translate(0 -55) rotate(3) scale(.469) translate(-228 -351)\"><use href=\"#w6-R2\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"0\" transform=\"translate(0 -54) rotate(0) scale(.469) translate(-239 -357)\"><use href=\"#w6-R0\"/></g></g>"
+    ]
+  },
+  {
+    "name": "被撞见 · 收书",
+    "ms": [
+      75,
+      66,
+      46,
+      47,
+      67,
+      47,
+      58
+    ],
+    "frames": [
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"4\" transform=\"translate(0 -54) rotate(0) scale(.469) translate(-219 -357)\"><use href=\"#w6-R4\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"4\" transform=\"translate(-1 -50) rotate(-3) scale(.469) translate(-219 -357)\"><use href=\"#w6-R4\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"5\" transform=\"translate(0 -52) rotate(0) scale(.469) translate(-210 -375)\"><use href=\"#w6-R5\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"5\" transform=\"translate(-3 -42) rotate(-3) scale(.469) translate(-210 -375)\"><use href=\"#w6-R5\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"5\" transform=\"translate(0 -40) rotate(5) scale(.469) translate(-210 -375)\"><use href=\"#w6-R5\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"5\" transform=\"translate(-8 -51) rotate(-8) scale(.469) translate(-210 -375)\"><use href=\"#w6-R5\"/></g></g>",
+      "<g transform=\"translate(0 105) scale(1.25)\"><g data-player=\"21\" data-outfit=\"p21\" data-read06=\"5\" transform=\"translate(0 -48) rotate(1) scale(.469) translate(-210 -375)\"><use href=\"#w6-R5\"/></g></g>"
+    ]
+  }
+]

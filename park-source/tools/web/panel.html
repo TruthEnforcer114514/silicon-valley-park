@@ -1,0 +1,18 @@
+<style>
+#boot23{pointer-events:auto;font-variant-numeric:tabular-nums;--fill:0%}
+#boot23[hidden],#netWait[hidden],#boot23 i:after{display:none!important}
+#boot23 i,#netWait .track{position:relative;display:block;overflow:hidden;height:.43em;background:#22374e}
+#boot23 i:before,#netWait .track:before{content:"";display:block;position:absolute;inset:0;background:#ffd474;transform:scaleX(var(--fill,0));transform-origin:0% 50%}
+#boot23 section{max-width:94vw}
+#boot23 header{line-height:1.5;white-space:nowrap}
+#boot23 .retry,#netWait .retry{margin-top:.6em;border:0;background:transparent;padding:.1em 0;color:#ffd474;font:inherit;cursor:pointer}
+#netWait{position:fixed;left:50%;bottom:calc((100vh - min(100vh,56.25vw))/2 + min(4vh,2.25vw));transform:translateX(-50%);background:#081326;color:#d8ecfc;z-index:2050;font:600 clamp(12px,min(1.3vw,2.3vh),20px)/1.25 Consolas,"Microsoft YaHei",monospace;font-variant-numeric:tabular-nums;padding:.55em 1em .65em;min-width:min(15em,93vw);white-space:nowrap;border-left:3px solid #6ef3c3}
+#netWait header{display:flex;align-items:center;justify-content:space-between;gap:1.35em}
+#netWait b{font-weight:700;color:#7af4c3}
+#netWait .track{margin-top:.45em;height:.26em}
+#netWait[data-gate]{bottom:auto;top:calc((100vh - min(100vh,56.25vw))/2 + 1em);left:auto;right:calc((100vw - min(100vw,177.777778vh))/2 + 1em);transform:none}
+body[data-pending] #title08 #start{display:none!important}
+body[data-fence] .go30{visibility:hidden}
+@media(max-width:520px){#boot23 section{min-width:90vw}#boot23 header{gap:.4em}#netWait{font-size:11px}}
+</style>
+<aside id="netWait" role="status" hidden><header><b>❯ 载入</b><span>0%</span></header><div class="track"></div></aside>

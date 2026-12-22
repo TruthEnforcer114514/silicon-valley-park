@@ -1,0 +1,45 @@
+狂扁小模型 · 硅谷乐园
+免费网页版
+本作为非商业同人游戏。角色名与剧情均为虚构，原作者及相关品牌未为本作背书。
+
+【鲸鱼娘与女仆造型】
+鲸鱼娘形象原作　上善无形 https://www.bilibili.com/opus/1231977657712771073
+DeepSeek 女仆版二次设计　ZipZipPipe https://www.pixiv.net/artworks/148186519
+二次设计说明 https://www.bilibili.com/opus/1247156596114456581
+本作改绘了比例、服装、道具、动作和光影，含头像、过场与制服。上述形象的改编美术沿用 CC BY-NC-SA 4.0 署名、非商业性使用、相同方式共享。 https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+【角色设计　@甶丶】
+作者主页 https://space.bilibili.com/1758596086
+原设来自作者角色主库 https://github.com/fuzhu-ai-chan/ai-chan-designs
+本作采用角色主库中的七项设计。
+作者设定、选稿和定稿，视觉素材使用 AI 辅助。本作改绘比例、服装细节、表情与动作，制作了游戏用矢量分帧。适用 CC BY-NC-SA 4.0 署名、非商业性使用、相同方式共享。 https://creativecommons.org/licenses/by-nc-sa/4.0/
+作者的授权说明 https://github.com/fuzhu-ai-chan/ai-chan-designs/blob/main/版权与授权.md
+
+【角色原设　ZipZipPipe】
+《AI 娘化》 https://www.pixiv.net/artworks/148186519
+部分短发造型参考 https://www.bilibili.com/opus/1233069202138464289
+部分角色结合图集中的人物设计与前述女仆制服。制服改编部分沿用 CC BY-NC-SA 4.0。
+图鉴收录的原设 https://selinlee.github.io/ai-moe-atlas/zh/characters/zipzippipe-qwen/
+补充原设一 https://www.bilibili.com/opus/1236803362705375305
+补充原设二 https://www.bilibili.com/opus/1253808555541135367
+补充原设三 https://www.bilibili.com/opus/1240327263126290448
+补充原设四 https://www.bilibili.com/opus/1259436942689304579
+补充原设五 https://www.bilibili.com/opus/1269437134073233414
+补充原设六 https://www.bilibili.com/opus/1273367321200558082
+四人合绘 https://www.bilibili.com/opus/1233310497725481001
+《一些更新》第 5 张 https://www.pixiv.net/artworks/150718881
+上述形象在本作中改绘为小比例角色，重新设计了动作、表情、道具和服装细节。保留原设计者各自的条件，女仆形象的许可仅适用于相应改编。
+
+【场景与制作】
+相馆柜员、领蛋摊柜员、旧站三名窗口职员、两名搬运工、检票员、过街背包客、P3 司机沿用项目早期场景设计。片头另有两位剪彩嘉宾。
+本作使用 Codex 辅助开发和测试，部分原画、「蒸斗」与「饿」字标使用图像生成工具，再进行选稿、改绘、矢量化与编排。
+资料与出处　AI 娘图鉴 https://selinlee.github.io/ai-moe-atlas/zh/models/
+部分原设参考的收录处 https://github.com/Misakago/langcore-live2d-studio/tree/main/artwork/ai-girls
+
+【音乐与音效】
+《嘘》《追着太阳跑》《沿河暮色》《快门进行曲》《这招我会了！》《后巷合唱团》《驳回》《日落之前》
+音乐、动作拟音与围读笑声由项目脚本编排合成。
+
+【使用说明】
+本作有权许可的程序可非商业学习、修改和免费分享。分享时请保留出处，写明改动，附上对应源码和构建说明，后续使用者享有同等权利。详见源码包 LICENSE.txt。
+画面、配乐和角色原设依各自来源适用相应条件。上述要求不给单独授权的素材增加限制。详见 ASSETS.md。

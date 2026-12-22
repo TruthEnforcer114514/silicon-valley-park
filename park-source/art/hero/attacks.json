@@ -1,0 +1,169 @@
+{
+  "转身": {
+    "$svg": "art/hero/attacks/part-000.svgpart"
+  },
+  "铲入": {
+    "$svg": "art/hero/attacks/part-001.svgpart"
+  },
+  "挑升": {
+    "$svg": "art/hero/attacks/part-002.svgpart"
+  },
+  "翻鳍": {
+    "$svg": "art/hero/attacks/part-003.svgpart"
+  },
+  "下拉": {
+    "$svg": "art/hero/attacks/part-004.svgpart"
+  },
+  "拍地": {
+    "$svg": "art/hero/attacks/part-005.svgpart"
+  },
+  "回旋0": {
+    "$svg": "art/hero/attacks/part-006.svgpart"
+  },
+  "回旋1": {
+    "$svg": "art/hero/attacks/part-007.svgpart"
+  },
+  "回旋2": {
+    "$svg": "art/hero/attacks/part-008.svgpart"
+  },
+  "回身": {
+    "$svg": "art/hero/attacks/part-009.svgpart"
+  },
+  "刹停": {
+    "$svg": "art/hero/attacks/part-010.svgpart"
+  },
+  "目标": "<!-- agent13 -->",
+  "俯身": {
+    "$svg": "art/hero/attacks/part-011.svgpart"
+  },
+  "举起": {
+    "$svg": "art/hero/attacks/part-012.svgpart"
+  },
+  "抛出": {
+    "$svg": "art/hero/attacks/part-013.svgpart"
+  },
+  "左肘": {
+    "$svg": "art/hero/attacks/part-014.svgpart"
+  },
+  "抓0": {
+    "$svg": "art/hero/attacks/part-015.svgpart"
+  },
+  "抓1": {
+    "$svg": "art/hero/attacks/part-016.svgpart"
+  },
+  "抓2": {
+    "$svg": "art/hero/attacks/part-017.svgpart"
+  },
+  "抓3": {
+    "$svg": "art/hero/attacks/part-018.svgpart"
+  },
+  "抓4": {
+    "$svg": "art/hero/attacks/part-019.svgpart"
+  },
+  "抓5": {
+    "$svg": "art/hero/attacks/part-020.svgpart"
+  },
+  "抓6": {
+    "$svg": "art/hero/attacks/part-021.svgpart"
+  },
+  "抓7": {
+    "$svg": "art/hero/attacks/part-022.svgpart"
+  },
+  "抓8": {
+    "$svg": "art/hero/attacks/part-023.svgpart"
+  },
+  "抓9": {
+    "$svg": "art/hero/attacks/part-024.svgpart"
+  },
+  "抓10": {
+    "$svg": "art/hero/attacks/part-025.svgpart"
+  },
+  "抓11": {
+    "$svg": "art/hero/attacks/part-026.svgpart"
+  },
+  "抓12": {
+    "$svg": "art/hero/attacks/part-027.svgpart"
+  },
+  "抓13": {
+    "$svg": "art/hero/attacks/part-028.svgpart"
+  },
+  "抓14": {
+    "$svg": "art/hero/attacks/part-029.svgpart"
+  },
+  "抓15": {
+    "$svg": "art/hero/attacks/part-030.svgpart"
+  },
+  "家0": {
+    "$svg": "art/hero/attacks/part-031.svgpart"
+  },
+  "家1": {
+    "$svg": "art/hero/attacks/part-032.svgpart"
+  },
+  "家2": {
+    "$svg": "art/hero/attacks/part-033.svgpart"
+  },
+  "家3": {
+    "$svg": "art/hero/attacks/part-034.svgpart"
+  },
+  "家4": {
+    "$svg": "art/hero/attacks/part-035.svgpart"
+  },
+  "家5": {
+    "$svg": "art/hero/attacks/part-036.svgpart"
+  },
+  "家6": {
+    "$svg": "art/hero/attacks/part-037.svgpart"
+  },
+  "家7": {
+    "$svg": "art/hero/attacks/part-038.svgpart"
+  },
+  "家8": {
+    "$svg": "art/hero/attacks/part-039.svgpart"
+  },
+  "家9": {
+    "$svg": "art/hero/attacks/part-040.svgpart"
+  },
+  "持箱": {
+    "$svg": "art/hero/attacks/part-041.svgpart"
+  },
+  "抱箱走0": {
+    "$svg": "art/hero/attacks/part-042.svgpart"
+  },
+  "抱箱走1": {
+    "$svg": "art/hero/attacks/part-043.svgpart"
+  },
+  "抱箱走2": {
+    "$svg": "art/hero/attacks/part-044.svgpart"
+  },
+  "抱箱走3": {
+    "$svg": "art/hero/attacks/part-045.svgpart"
+  },
+  "抱箱走4": {
+    "$svg": "art/hero/attacks/part-046.svgpart"
+  },
+  "抱箱走5": {
+    "$svg": "art/hero/attacks/part-047.svgpart"
+  },
+  "抱箱跑0": {
+    "$svg": "art/hero/attacks/part-048.svgpart"
+  },
+  "抱箱跑1": {
+    "$svg": "art/hero/attacks/part-049.svgpart"
+  },
+  "抱箱跑2": {
+    "$svg": "art/hero/attacks/part-050.svgpart"
+  },
+  "抱箱跑3": {
+    "$svg": "art/hero/attacks/part-051.svgpart"
+  },
+  "抱箱跑4": {
+    "$svg": "art/hero/attacks/part-052.svgpart"
+  },
+  "抱箱跑5": {
+    "$svg": "art/hero/attacks/part-053.svgpart"
+  },
+  "rays": {
+    "家7": "<g transform=\"translate(228 470) scale(1 .964) translate(-228 -470)\"><g transform=\"translate(228 470) scale(1.18) translate(-300 -468) translate(44.400000000000006 65.856) scale(0.852)\"><rect width=\"1064\" height=\"490\" fill=\"none\" stroke=\"black\" stroke-width=\"5\"/><path fill=\"white\" d=\"M548 2L165 -326 560 2ZM697 2L419 -492 704 2ZM824 2L820 -271 834 2ZM871 2L931 -326 882 2ZM982 2L1082 -142 998 2ZM509 487L-11 900 532 487ZM678 487L377 976 688 487ZM816 487L796 749 818 487ZM860 487L915 995 865 487ZM905 487L1003 787 919 487ZM1061 27L1420 -308 1061 33ZM1061 126L1489 -69 1061 143ZM1061 178L1506 59 1061 182ZM1061 208L1248 190 1061 218ZM1061 236L1455 245 1061 249ZM1061 258L1541 298 1061 260ZM1061 284L1248 323 1061 287ZM1061 325L1162 377 1061 345ZM1061 425L1213 562 1061 439Z\"/></g></g>",
+    "家8": "<g transform=\"translate(228 470) scale(1 .964) translate(-228 -470)\"><g transform=\"translate(228 470) scale(1.18) translate(-300 -468) translate(44.400000000000006 65.00400000000002) scale(0.852)\"><rect width=\"1064\" height=\"493\" fill=\"none\" stroke=\"white\" stroke-width=\"5\"/><path fill=\"black\" d=\"M122 2L-634 -253 128 2ZM140 2L-531 -234 158 2ZM344 2L-700 -510 352 2ZM361 2L86 -142 377 2ZM430 2L32 -234 434 2ZM444 2L32 -253 450 2ZM543 2L129 -345 553 2ZM555 2L355 -179 570 2ZM706 2L609 -179 708 2ZM715 2L486 -455 718 2ZM750 2L604 -418 755 2ZM756 2L672 -308 774 2ZM777 2L662 -473 780 2ZM855 2L898 -510 858 2ZM907 2L1038 -436 909 2ZM912 2L1074 -455 925 2ZM927 2L1075 -381 930 2ZM974 2L1196 -381 976 2ZM980 2L1275 -473 987 2ZM1058 2L1488 -455 1063 2ZM546 490L37 928 548 490ZM754 490L674 736 756 490ZM796 490L737 870 799 490ZM804 490L774 774 811 490ZM912 490L971 660 922 490ZM1004 490L1345 985 1010 490ZM2 7L-502 -133 2 9ZM2 12L-438 -106 2 16ZM2 20L-1016 -247 2 22ZM2 202L-1658 129 2 205ZM2 349L-888 473 2 358ZM2 360L-631 453 2 363ZM2 406L-1273 660 2 408ZM2 411L-1401 705 2 417ZM2 420L-1337 712 2 424ZM1061 0L1265 -216 1061 4ZM1061 7L1420 -364 1061 10ZM1061 54L1472 -283 1061 58ZM1061 61L1162 -14 1061 69ZM1061 71L1265 -82 1061 73ZM1061 135L1386 -14 1061 139ZM1061 178L1506 59 1061 182ZM1061 183L1317 124 1061 190ZM1061 216L1248 197 1061 218ZM1061 231L1437 217 1061 233ZM1061 241L1437 261 1061 256ZM1061 260L1420 294 1061 263ZM1061 298L1213 339 1061 301ZM1061 302L1489 422 1061 304ZM1061 344L1541 577 1061 352ZM1061 353L1420 535 1061 355ZM1061 407L1282 575 1061 411ZM1061 415L1248 569 1061 425ZM1061 430L1231 575 1061 432ZM1061 465L1541 948 1061 467Z\"/></g></g>"
+  }
+}

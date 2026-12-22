@@ -1,0 +1,8 @@
+
+ #movie[data-scene-view="court"] :is(#courtScore01,#dunk16,#inHoop24,#flag164,#flag163){visibility:hidden}
+ #movie[data-scene-receipt="waiting"] #pass16, #movie[data-scene-view="garage"] #pass16{visibility:hidden}
+ #movie[data-scene-view="garage"] #garageCargo01{filter:brightness(.58)}
+ #movie[data-scene-view="garage"] #garageCar01{opacity:.8}
+ #metal06,#enamel06,#driver06{filter:url(#carPaint06)}
+ #movie[data-scene-view="court"] #crowdWave01 > g{transform:none}
+ 

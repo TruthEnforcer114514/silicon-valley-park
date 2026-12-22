@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>硅谷乐园 · 画格预览</title>
+<style>
+*{box-sizing:border-box}
+html{font:15px/1.5 system-ui,sans-serif;color-scheme:dark;background:#0d1525;color:#f5f7fb}
+body{margin:0;display:grid;grid-template:1fr/ minmax(17rem,23vw) 1fr;height:100dvh}
+aside,main{min-height:0;min-width:0;padding:clamp(15px,2.5vw,38px);display:flex;flex-direction:column;gap:16px}
+aside{border-right:1px solid #344055;background:#131e32}
+small,code,output{font:14px/1.5 Consolas,monospace;color:#96b1d2}
+h1,h2,p{margin:0}
+h1{font-size:22px}
+h2{font:600 24px/1.4 Consolas,monospace;color:#91f0d8;word-break:break-word}
+input,select,button{font:inherit;border:1px solid #41516a;border-radius:8px;background:#18263e;padding:10px;color:inherit}
+select{min-height:0;flex:1;background:transparent;border:none;border-radius:0;padding:0;font-family:Consolas,monospace}
+option{padding:7px 10px;border-radius:5px}
+option:checked{background:#285276;color:white}
+button{cursor:pointer;padding:7px 16px}
+button:hover{background:#2a4668}
+:focus-visible{outline:2px solid #91f0d8;outline-offset:2px}
+header,footer,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header,footer{justify-content:space-between}
+figure{flex:1;min-height:0;margin:0;display:grid;place-items:center;border-radius:14px;overflow:hidden;
+background:conic-gradient(#e3dfdc 25%,#eeebe7 0 50%,#e3dfdc 0 75%,#eeebe7 0) 0/32px 32px}
+figure.dark{background:#26324a}
+svg{width:100%;height:100%;min-height:0}
+#file{color:#cedded;user-select:all}
+@media(max-width:700px){body{grid-template:36% 1fr/1fr}aside,main{gap:8px}aside{border-bottom:1px solid #344055}small{display:none}}
+</style>
+<aside>
+  <h1>硅谷乐园 · 画格</h1>
+  <input id="query" placeholder="搜索画格 ID 或文件名" type="search" aria-label="搜索画格 ID 或文件名">
+  <select id="list" aria-label="画格列表" size="14"></select>
+  <output id="count"></output>
+</aside>
+<main>
+  <header><div><h2 id="frame">画格预览</h2><code id="file"></code></div>
+    <nav><button id="prev">← 上一格</button><button id="next">下一格 →</button></nav>
+  </header>
+  <figure><svg id="image" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="所选画格"><defs id="bank"></defs><use id="show"></use></svg></figure>
+  <footer>
+    <div><output id="info"></output><br><small>预览单个图层。完整动作和遮挡请以游戏内合成为准。</small></div>
+    <button id="back">切换底色</button>
+  </footer>
+</main>
+<script id="data" type="application/json"><!--DATA--></script>
+<script>
+'use strict'
+const el=id=>document.getElementById(id)
+if(!el('data').textContent.trim().startsWith('{')){
+  el('frame').textContent='请先运行 node tools/frames.mjs'
+  el('file').textContent='运行后打开 dist/画格预览.html'
+}else{
+  const {entries,origins,pages,base}=JSON.parse(el('data').textContent)
+  el('data').remove()
+  const map=new Map(entries.map(row=>[row[0],row]))
+  const list=el('list'), search=el('query'), bank=el('bank'), show=el('show')
+  const clips=base.slice(base.indexOf('>',base.indexOf('<defs'))+1,base.lastIndexOf('</defs>'))
+  function showFrame(){
+    const index=list.selectedIndex
+    el('count').textContent=(index+1)+' / '+list.length+' 组'
+    if(index<0){
+      el('frame').textContent='没有匹配的画格'
+      el('file').textContent=el('info').textContent=''
+      show.removeAttribute('href')
+      return
+    }
+    const n=Number(list.value)
+    const key=entries[n][0]
+    const data=[],used=new Set()
+    function collect(id){
+      if(used.has(id))return
+      used.add(id)
+      const [,page,start,length,refs]=map.get(id)
+      refs.forEach(collect)
+      data.push(pages[page].slice(start,start+length))
+    }
+    collect(key)
+    bank.innerHTML=clips+data.join('')
+    show.setAttribute('href','#'+key)
+    const box=show.getBBox()
+    const pad=Math.max(3,Math.max(box.width,box.height)*.08)
+    el('image').setAttribute('viewBox',[box.x-pad,box.y-pad,box.width+pad*2,box.height+pad*2].join(' '))
+    el('frame').textContent=key
+    el('file').textContent=origins[n]
+    el('info').textContent='图形范围 '+Math.round(box.width)+' × '+Math.round(box.height)+'  ·  引用 '+(used.size-1)+' 组'
+  }
+  function filter(){
+    const term=search.value.trim().toLowerCase()
+    const options=document.createDocumentFragment()
+    entries.forEach(([id],i)=>{
+      if((id+' '+origins[i]).toLowerCase().includes(term)) options.append(new Option(id,i))
+    })
+    list.replaceChildren(options)
+    list.selectedIndex=list.length?0:-1
+    showFrame()
+  }
+  function step(delta){
+    if(!list.length)return
+    list.selectedIndex=(list.selectedIndex+list.length+delta)%list.length
+    showFrame()
+    list.selectedOptions[0].scrollIntoView({block:'nearest'})
+  }
+  el('prev').onclick=()=>step(-1)
+  el('next').onclick=()=>step(1)
+  el('back').onclick=()=>document.querySelector('figure').classList.toggle('dark')
+  list.onchange=showFrame
+  search.oninput=filter
+  document.onkeydown=e=>{
+    if(e.target===search || e.altKey || e.ctrlKey || e.metaKey)return
+    if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
+      e.preventDefault()
+      step(e.key==='ArrowLeft'?-1:1)
+    }
+  }
+  filter()
+}
+</script>
+</html>
