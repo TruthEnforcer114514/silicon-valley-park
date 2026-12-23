@@ -22,7 +22,6 @@
 #faceTerm svg{position:absolute;inset:0;width:100%;height:100%}
 
 #gear21{grid-column:1/-1;border-top:1px solid #345069;margin:.35cqw .14cqw 0 .4cqw;padding:.28cqw 0 .08cqw;font:600 1.25cqw/1.55 var(--font);animation:unfold21 .15s ease-out;white-space:nowrap}
-#gear21.chosen24{animation:none}
 @keyframes unfold21{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
 #gear21:has([data-equip21]){pointer-events:auto}
 #gear21 [data-equip21],#gear21:has([data-equip21]) footer{cursor:pointer}
@@ -34,6 +33,14 @@
 #gear21 .slot21,#actionTerm .castKey21{display:inline-block;color:var(--ink);background:var(--gold);font-weight:800;text-align:center;line-height:1.19;padding:0 .28cqw}
 #gear21 .slot21{width:1.42em;padding:0}
 #gear21 footer{padding:.33cqw .34cqw 0;color:var(--dim);font-size:1.12cqw;border-top:1px solid #27425a;margin-top:.26cqw}
+/* 技能终端随画面居中。收起时仍沿用常驻状态栏的位置。 */
+#selfTerm:has(#gear21:not([hidden])){
+  top:50%;left:50%;z-index:15;transform:translate(-50%,-50%) scale(1.38);
+  padding:.72cqw 1.04cqw .76cqw .64cqw;
+  box-shadow:0 0 0 .1cqw #579791,0 .7cqw 2cqw #030b1a88,0 0 0 100vmax #060c1e66
+}
+#gear21 footer{color:var(--paper);text-align:center}
+#gear21 footer .keyPin30{display:inline-block;line-height:1.2}
 #selfTerm:has(#gear21:not([hidden])) #keysTerm{display:none}
 #selfTerm #parkHelp{gap:.65cqw}
 #selfTerm #keysTerm:has(#parkHelp:not([hidden])){justify-content:space-between;font-size:1.13cqw;gap:.45cqw}

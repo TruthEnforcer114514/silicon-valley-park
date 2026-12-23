@@ -1,19 +1,22 @@
  // 脚底以同一份世界落点生成，避免战斗层再次从桶上跳下。
  function landAlley02(){
-   const hx=actorX+R.cap(95-(actorX-23840)*.32,55,99)
+   // 从售票站回来时鲸鲸站在右边，白龙在桶前落地，黑龙和蓝龙分守两翼。
+   const back=actorX>24300
+   const hx=back?actorX-78:actorX+R.cap(95-(actorX-23840)*.32,55,99)
    const {zoom,lane}=foot16(hx,actorY)
    const hy=lane+351*zoom
    const ids=[21,3,22,23],depths=[351,274,386,395]
-   const land=ids.map((id,j)=>[hx+[285,139,-186,474][j],lane+depths[j]*zoom])
+   const offsets=back?[-285,-139,-474,186]:[285,139,-186,474]
+   const land=ids.map((id,j)=>[hx+offsets[j],lane+depths[j]*zoom])
    const looks={},feet={}
    const routes=ids.map((id,j)=>{
-     const [x,y]=land[j],sx=x+[R.cap(24308-x,45,88),72,-89,79][j],sy=y-[69,33,80,83][j]
+     const [x,y]=land[j],sx=x+(back?[-76,-72,-89,79]:[R.cap(24308-x,45,88),72,-89,79])[j],sy=y-[69,33,80,83][j]
      const toFoot=(X,Y)=>[(X-24190)/.89,(Y-369)/.89,zoom*.8/.89]
      looks[id]=x>hx?-1:1
      feet[id]=toFoot(x,y)
      return {id,x,y,sx,sy,toFoot,start:[98,119,105,110][j],end:[181,178,173,184][j]}
    })
-   return {feet,land,looks,depth:depths[0],hx,hy,x:actorX,y:actorY,cam,aim:hx-489,routes}
+   return {feet,land,looks,depth:depths[0],hx,hy,x:actorX,y:actorY,cam,aim:hx-(back?791:489),routes}
  }
  function approachAlley27(d,t){
    const m=d.layout

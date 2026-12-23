@@ -10,7 +10,7 @@
  const slots21=[['J','词场转动',40],['K','使俺胃舒坦',100],['L','安全对齐',100]]
  const available21=i=>i===0||!!active?.options.banDemo||i===1&&done.has(5)||i===2&&done.has(13)&&(!prize26||prize26.got)
  const gearWalk21=new Set()
- let primary21=null,gearOpen21=false,pick21=-1,gearUntil21=-1,boot21=false,castKey21=''
+ let primary21=null,gearOpen21=false,gearUntil21=-1,boot21=false,castKey21=''
  const nowSlot21=()=>primary21??0
  const keyOf21=s=>s.ultimate==='pollute'?2:s.ultimate==='sandevistan'?1:0
  function setSlot21(i,announce=true){
@@ -30,23 +30,30 @@
    const cls=sel?'sel21':can?'':'off21'
    return '<div class="'+cls+'"'+(can&&!auto?' data-equip21="'+i+'"':'')+'><span class="on21">'+(sel?'❯':'')+'</span><span class="'+(sel?'slot21':'')+'">'+key+'</span><span>'+(can?name:'····')+'</span><span>'+(can?(nowSlot21()===i&&(!auto||ok||prize26)?'<b>✓ </b>':'')+'算力 '+cost:'—')+'</span></div>'
   }).join('')
-  html+='<footer>'+(auto&&prize26?alignFoot30():ok?'<b>✓</b> 已装备　<b>空格</b> 施放　　<b>I</b> 打开终端':'<b>J K L</b> 选择　 松开 <b>I</b> 装备　 <b>Esc</b> 取消')+'</footer>'
-  by('gear21').classList.toggle('chosen24',!auto&&gearOpen21&&pick21>=0);ui('gear21',html)
+  const key=(ch,on)=>'<b'+(on?' class="keyPin30"':'')+'>'+ch+'</b>'
+  const doneHint='<b>✓</b> 已装备　<b>空格</b> 施放　　按 <b>I</b> 切换'
+  const demoHint='按 '+key('I',choice<0)+' 打开终端　按 '+key('J',choice===0)+' 装备'
+  const manualHint='<b>J K L</b> 选择即装备　　<b>I</b> / <b>Esc</b> 取消'
+  html+='<footer>'+(ok?doneHint:auto?(prize26?alignFoot30():demoHint):manualHint)+'</footer>'
+  ui('gear21',html)
  }
  function quick21(){
-  const i=pick21>=0?pick21:nowSlot21()
+  const i=nowSlot21()
   const live=active&&arena.status()
   watch('EQUIP','/equip '+slots21[i][1],live?live.hunger:power19,false,live)
   monitor.hidden=false
   drawSlots21(i)
  }
- function finishGear21(apply){
+ function finishGear21(slot=-1,resume=true){
   if(!gearOpen21)return
+  if(slot>=0&&!setSlot21(slot)){
+   arena.foley23('back',.36,.72)
+   return
+  }
   gearOpen21=false
-  if(apply&&pick21>=0)setSlot21(pick21)
-  arena.foley23(apply&&pick21>=0?'ok':'back',.36,.68)
-  pick21=-1;ui('gear21','')
-  if(apply)for(const c of gearWalk21){
+  arena.foley23(slot>=0?'ok':'back',.36,.68)
+  ui('gear21','')
+  if(resume)for(const c of gearWalk21){
    if(active){active.movement.add(c);arena.down(({KeyA:'a',KeyD:'d',KeyW:'w',KeyS:'s',ArrowLeft:'a',ArrowRight:'d',ArrowUp:'w',ArrowDown:'s'})[c])}
    else keys.add(c)
   }
@@ -57,30 +64,24 @@
   if(gearOpen21&&e.type==='keyup')gearWalk21.delete(e.code)
   if(!gearOpen21){
    if(e.type!=='keydown'||e.code!=='KeyI'||e.repeat||e.ctrlKey||e.altKey||e.metaKey||!started||playhead<first||playhead>=finalCue||pausedShell||paused||held||ending||departure16||crossing21||dragonJump||learnClock20>=0||!finish.hidden||freeAuto||freeCup>=0||active&&arena.status().scene27||active&&arena.status().phase!=='fight')return false
-   gearOpen21=true;pick21=-1;releaseChain18();arena.foley23('open',.36,.7)
+   gearOpen21=true;releaseChain18();arena.foley23('open',.36,.7)
    if(!active)ui('parkPanel','')
    gearWalk21.clear()
    for(const c of (active?active.movement:keys))if(['KeyA','KeyD','KeyW','KeyS','ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(c))gearWalk21.add(c)
    if(active){arena.unfocus();active.movement.clear()}
    keys.clear();clearStride16();quick21()
-  }
-  e.preventDefault();e.stopImmediatePropagation()
-  if(e.type==='keyup'&&e.code==='KeyI')finishGear21(true)
-  else if(e.type==='keydown'&&!e.repeat){
-   if(e.code==='Escape')finishGear21(false)
+  }else if(e.type==='keydown'&&!e.repeat){
+   if(e.code==='Escape'||e.code==='KeyI')finishGear21()
    else{
     const i=['KeyJ','KeyK','KeyL'].indexOf(e.code)
-    if(i>=0){
-     pick21=available21(i)?i:-1
-     arena.foley23(pick21<0?'back':'key',.36,.72,.92+i*.09)
-     quick21()
-    }
+    if(i>=0)finishGear21(i)
    }
   }
+  e.preventDefault();e.stopImmediatePropagation()
   return true
  }
- addEventListener('blur',()=>finishGear21(false))
- document.addEventListener('visibilitychange',()=>{if(document.hidden)finishGear21(false)})
+ addEventListener('blur',()=>finishGear21(-1,false))
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)finishGear21(-1,false)})
  function demoGear21(){
   const f=playhead
   if(f<89||f>=first){

@@ -95,13 +95,38 @@ function place05(x,y,c){
 function land21(d,dt){
  const f=window.parkFight,clamp=t=>Math.min(1,Math.max(0,t)),ease=t=>1-(1-clamp(t))**2
  const was=d.ms,t=d.ms+=Math.min(dt,110)
- const air=920,glide=474,span=air+glide+148
- const u=clamp(t/air),r=clamp((t-air)/glide),s=u*(1.25-.25*u),h=4*u*(1-u),roll=-14*h+5*u
+ // 首次弹过售票站，沿原路滑到后巷。再被拍回仍停在售票站。
+ const air=d.guide?2120:920,glide=474,span=air+glide+148
+ if(d.guide&&t>=span){
+   const beat=t-span
+   if(was<span){
+     d.node.remove();by('hero').style.visibility='';by('floorSun05').style.visibility=''
+     poseKey=''
+   }
+   // 听见笑声，回头停半拍，再顺着视线带出铁桶和罐子。
+   dir=beat<350?1:-1
+   look=d.startLook+(465-d.startLook)*R.smooth(clamp((beat-850)/820))
+   d.rollTin=beat>=1060
+   if(was<span+1700&&beat>=1700)f.foley23('tin',.32,.58,1.08)
+   if(was<span+1900&&beat>=1900)f.foley23('clink',.18,.41,.95)
+   const frame=Math.floor(t*.024)
+   clock+=frame-d.frame;d.frame=frame
+   if(beat>=2600){
+     resetPass21();timer=0;keys.clear();clearStep23();clearStride16()
+   }
+   takeHero(d.x,d.y,-1,-1,true,clock);bar()
+   return
+ }
+ const u=clamp(t/920),r=clamp((t-air)/glide),s=u*(1.25-.25*u)
+ const v=d.guide?clamp((t-920)/(air-920)):0,bounce=4*v*(1-v)
+ if(d.guide&&was<920&&t>=920)f.foley23('floor',.46,.72,.86)
+ const h=4*u*(1-u)+.78*bounce,roll=-14*h+5*u
  const ground=d.wy+(d.y-d.wy)*s
- const x=d.wx+(d.x+179-d.wx)*s-179*ease(r)
+ const firstStop=d.guide?26350:d.x
+ const x=d.wx+(firstStop+179-d.wx)*s+(d.x-firstStop)*v*(.6+v*(1.3-.9*v))-179*ease(r)
  const y=ground-135*h
  const tx=(x-d.wx)/d.zoom,ty=(y-d.wy)/d.zoom
- cam=d.from+(d.to-d.from)*(.61*s+.39*R.smooth(t/(air+glide)))
+ cam=d.from+(d.to-d.from)*(d.guide?(x-d.wx)/(d.x-d.wx):.61*s+.39*R.smooth(t/(air+glide)))
  actorX=x;actorY=ground
  const move=(n,dx,dy,deg=0)=>n.setAttribute('transform','translate('+sub05(dx)+' '+sub05(dy)+') rotate('+deg+' 242 317)')
  if(d.flash&&t>=90){d.flash.remove();d.flash=null}

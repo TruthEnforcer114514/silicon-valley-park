@@ -93,9 +93,9 @@ function planPrize30(d){
 const alignSteps30={"get":26,"open":42,"choose":56,"confirm":78,"close":94,"end":96}
 function alignFoot30(){
  const f=prize26.cel,t=alignSteps30
- const held=f<t.confirm
+ const choosing=f>=t.choose
  const key=(ch,on)=>'<b'+(on?' class="keyPin30"':'')+'>'+ch+'</b>'
- return key('I',held)+' 终端　'+key('J',false)+' '+key('K',false)+' '+key('L',held&&f>=t.choose)+' 选择'
+ return '按 '+key('I',!choosing)+' 打开终端　按 '+key('L',choosing)+' 装备'
 }
 function prizeHud26(){
  const f=prize26.cel,t=alignSteps30

@@ -33,9 +33,10 @@
    const beyond=x>25180||x<22800
    if(beyond&&at!=null)reset()
    if(quiet&&at!=null){shoot=canKick05=null}
-   if(ready&&!quiet&&at===null&&x>=23275&&x<=24500){
+   const guide=crossing21?.guide
+   if(ready&&!quiet&&at===null&&(guide?crossing21.rollTin:x>=23275&&x<=24500)){
      at=clock
-     landingX=Math.max(23912,Math.min(23978,x+(x<23935?76:-74)))
+     landingX=guide?x-72:Math.max(23912,Math.min(23978,x+(x<23935?76:-74)))
      landingY=Math.round(Math.max(392,Math.min(682,y)))
    }
    let t=at==null?-1:clock-at,k=shoot==null?-1:clock-shoot

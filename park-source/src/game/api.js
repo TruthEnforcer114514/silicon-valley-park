@@ -126,7 +126,7 @@
     riverLeft30=Math.max(0,riverLeft30-dt)
    if(returnFade30>0&&!paused&&!pausedShell&&!document.hidden){returnFade30=Math.max(0,returnFade30-dt);veil30(returnFade30/187)}
    if(pickupRest30>0&&!pausedShell&&!paused&&!down30&&!document.hidden&&(!held||ending)){
-    // 第一帧只累计松开 I 之后的部分，低帧率也不提前偷一帧。
+    // 第一帧只累计确认装备之后的部分，低帧率也不提前偷一帧。
     const step=real&&alignAt30?Math.min(dt,Math.max(0,performance.now()-alignAt30)):dt
     alignAt30=0
     pickupRest30-=Math.max(0,step)
@@ -167,15 +167,17 @@
      const bills=by('cash09')?.cloneNode(true)
      const from=cam,wx=cam+left+242*zoom,wy=top+350*zoom
      leave(false)
-     api.refillTea21(3);travel(26350,562)
+     const guide=!recall21&&!done.has(13)
+     api.refillTea21(3);travel(guide?24520:26350,562)
      recall21=true;dir=1
+     const startLook=guide?-155:0
      const node=mk('reentry27',by('world'))
      node.setAttribute('transform','translate('+(from+left)+' '+top+') scale('+zoom+')')
      if(bills){bills.removeAttribute('id');node.append(bills)}
      node.append(p)
      const get=k=>p.querySelector('[data-'+k+'27]')
      const ride=get('rider'),cage=get('cage'),stand=get('stand'),shadow=get('shadow'),flash=get('flash')
-     crossing21={reentry:true,x:actorX,y:actorY,frame:-1,ms:0,from,to:cam,wx,wy,zoom,node,p,ride,cage,stand,shadow,flash}
+     crossing21={reentry:true,guide,startLook,x:actorX,y:actorY,frame:-1,ms:0,from,to:guide?camAt(actorX,startLook):cam,wx,wy,zoom,node,p,ride,cage,stand,shadow,flash}
      by('hero').style.visibility='hidden';by('floorSun05').style.visibility='hidden'
      land21(crossing21,0);return true
     }
@@ -201,7 +203,7 @@
   },
   gate23,
   route23:()=>({limit:barrier23(act21(actorX))?.[2],group:barrier23(act21(actorX))?.[1],quota:active&&quota23[active.i],standing:active?.drawn.map(q=>q.id),landed:[...down16],tin:tinPact23()}),
-  gear21:()=>({open:gearOpen21,pick:pick21,slot:nowSlot21()}),
+  gear21:()=>({open:gearOpen21,pick:-1,slot:nowSlot21()}),
   groups,people,stops,travel,engage,seenCels
  }
  document.addEventListener('visibilitychange',()=>{if(document.hidden)quietAlley02()})

@@ -79,7 +79,7 @@
   if(node)node._key=''
  }
  function walkAlley02(dt){
-  const visible=(!active||active.i===14)&&!done.has(13)&&!jumping02&&playhead>=first&&playhead<finalCue&&24190-cam<1100&&actorX<edges21[11]
+  const visible=(!crossing21?.guide||crossing21.ms>=1200)&&(!active||active.i===14)&&!done.has(13)&&!jumping02&&playhead>=first&&playhead<finalCue&&24190-cam<1100&&actorX<edges21[11]
   if(!visible){
    if(alley02.inFrame)resetAlley02()
    return
@@ -87,7 +87,7 @@
   if(!alley02.inFrame){
    alley02.inFrame=true
    // 被拍回时，角色滑落这段走完静拍，第一阵笑声随落地进来。
-   alley02.elapsed=((crossing21?.reentry?crossing21.ms+180:0)+Math.max(0,dt))%5000
+   alley02.elapsed=((crossing21?.reentry?crossing21.ms+180-(crossing21.guide?1200:0):0)+Math.max(0,dt))%5000
   }else alley02.elapsed=(alley02.elapsed+dt)%5000
   const state=alleyState02()
   soundAlley02(state)

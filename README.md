@@ -1,6 +1,6 @@
 # 狂扁小模型 · 硅谷乐园
 
-**[在线玩](https://truthenforcer114514.github.io/silicon-valley-park/)**　·　[下载离线版和源码](https://github.com/TruthEnforcer114514/silicon-valley-park/releases/tag/v1.0.0)　·　[构建说明](park-source/README.md)
+**[在线玩](https://truthenforcer114514.github.io/silicon-valley-park/)**　·　[下载离线版和源码](https://github.com/TruthEnforcer114514/silicon-valley-park/releases/latest)　·　[构建说明](park-source/README.md)
 
 一款免费的单人横版动作网页游戏。陪鲸鲸逛一趟硅谷乐园，赶在日落之前回到车上。
 
@@ -13,7 +13,7 @@
 | W A S D | 移动，双击方向快跑 |
 | J / K / L | 连拳 / 闪身 / 尾扫 |
 | U / E | 抓取 / 互动 |
-| 按住 I，再按 J、K 或 L | 选择技能，松开 I 装备 |
+| 按 I 打开终端，再按 J、K 或 L | 选中即装备并退出，选择前可按 I 或 Esc 取消 |
 | 空格 | 施放已装备的技能 |
 | Esc | 暂停，按 C 查看制作与来源 |
 

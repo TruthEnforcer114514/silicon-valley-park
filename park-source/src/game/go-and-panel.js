@@ -187,8 +187,8 @@ function lamp30(){
  by('gear21').onclick=e=>{
   if(!gearOpen21)return
   const row=e.target.closest('[data-equip21]')
-  if(row){pick21=+row.dataset.equip21;finishGear21(true)}
-  else if(e.target.closest('footer'))finishGear21(false)
+  if(row)finishGear21(+row.dataset.equip21)
+  else if(e.target.closest('footer'))finishGear21()
  }
 
  consolePane.onclick=e=>{if(e.target===consolePane)shell(false)}
